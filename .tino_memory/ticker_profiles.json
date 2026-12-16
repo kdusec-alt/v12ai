@@ -4024,6 +4024,12 @@
     "ticker": "1591.TWO",
     "updated_at_tw": "2026-07-29T17:04:26+08:00"
   },
+  "1795.TW": {
+    "approval_note": "Tino Admin approved; applied as small SignalPacket bias only.",
+    "approved_at_tw": "2026-12-16T11:04:26+08:00",
+    "approved_bias": 0.0,
+    "ticker": "1795.TW"
+  },
   "2254.TW": {
     "active_family_count": 0,
     "approval_note": "Tino Admin approved; applied as small SignalPacket bias only.",
@@ -17587,6 +17593,12 @@
     "ticker": "3504.TW",
     "updated_at_tw": "2026-09-24T15:22:37+08:00"
   },
+  "3564.TWO": {
+    "approval_note": "Tino Admin approved; applied as small SignalPacket bias only.",
+    "approved_at_tw": "2026-12-16T11:04:27+08:00",
+    "approved_bias": 0.0,
+    "ticker": "3564.TWO"
+  },
   "3645.TW": {
     "active_family_count": 0,
     "approval_note": "Tino Admin approved; applied as small SignalPacket bias only.",
@@ -25181,6 +25193,12 @@
     "ticker": "6234.TWO",
     "updated_at_tw": "2026-11-03T23:26:04+08:00"
   },
+  "6550.TW": {
+    "approval_note": "Tino Admin approved; applied as small SignalPacket bias only.",
+    "approved_at_tw": "2026-12-16T11:04:27+08:00",
+    "approved_bias": 0.0,
+    "ticker": "6550.TW"
+  },
   "6586.TWO": {
     "active_family_count": 9,
     "approval_note": "Tino Admin approved; applied as small SignalPacket bias only.",
@@ -27660,6 +27678,18 @@
     "suggested_bias": 0.0,
     "ticker": "7704.TWO",
     "updated_at_tw": "2026-11-03T23:26:03+08:00"
+  },
+  "7714.TWO": {
+    "approval_note": "Tino Admin approved; applied as small SignalPacket bias only.",
+    "approved_at_tw": "2026-12-16T11:04:26+08:00",
+    "approved_bias": 0.0,
+    "ticker": "7714.TWO"
+  },
+  "7765.TW": {
+    "approval_note": "Tino Admin approved; applied as small SignalPacket bias only.",
+    "approved_at_tw": "2026-12-16T11:04:26+08:00",
+    "approved_bias": 0.0,
+    "ticker": "7765.TW"
   },
   "7767.TWO": {
     "active_family_count": 0,
