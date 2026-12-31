@@ -2,7 +2,7 @@
   "decision_influence": true,
   "models": {
     "TW": {
-      "audit_fingerprint": "ca53e91f1fb51e79",
+      "audit_fingerprint": "b6514a186abca0ac",
       "bounds": [
         0.94,
         1.06
@@ -156,45 +156,45 @@
         }
       },
       "gate": "candidate_failed_holdout",
-      "generation": 15,
-      "last_audit_count": 266,
+      "generation": 16,
+      "last_audit_count": 277,
       "market": "TW",
       "max_step": 0.0125,
       "multipliers": {},
-      "sample_count": 266,
+      "sample_count": 277,
       "status": "SHADOW",
       "train_count": 179,
       "train_through": "2026-11-11",
-      "trained_through": "2026-12-30",
-      "unique_sessions": 37,
-      "unique_tickers": 115,
-      "updated_at_tw": "2026-12-30T23:26:06+08:00",
+      "trained_through": "2026-12-31",
+      "unique_sessions": 38,
+      "unique_tickers": 119,
+      "updated_at_tw": "2026-12-31T23:35:44+08:00",
       "validation": {
         "baseline": {
-          "count": 87,
-          "hit_rate": 0.551724,
-          "log_loss": 0.849304,
-          "signed_margin": 0.069452
+          "count": 98,
+          "hit_rate": 0.591837,
+          "log_loss": 0.804531,
+          "signed_margin": 0.100668
         },
         "candidate": {
-          "count": 87,
-          "hit_rate": 0.551724,
-          "log_loss": 0.846058,
-          "signed_margin": 0.068954
+          "count": 98,
+          "hit_rate": 0.591837,
+          "log_loss": 0.802042,
+          "signed_margin": 0.099586
         },
         "passed": false,
         "previous_active": {
-          "count": 87,
-          "hit_rate": 0.551724,
-          "log_loss": 0.849304,
-          "signed_margin": 0.069452
+          "count": 98,
+          "hit_rate": 0.591837,
+          "log_loss": 0.804531,
+          "signed_margin": 0.100668
         },
         "previous_degraded": false
       },
-      "validation_count": 87,
+      "validation_count": 98,
       "validation_from": "2026-11-13",
       "validation_protocol": "session_holdout_v2",
-      "validation_sessions": 9
+      "validation_sessions": 10
     }
   },
   "safety": {
@@ -208,5 +208,5 @@
     "verified_t1_only": true
   },
   "schema": "TINO_V14_LEARNING_WEIGHTS_V1",
-  "updated_at_tw": "2026-12-30T23:26:06+08:00"
+  "updated_at_tw": "2026-12-31T23:35:44+08:00"
 }
